@@ -7,14 +7,14 @@ public class Variable  {
   int mark= sc.nextInt();
   sc.nextLine();
   String grade = sc.nextLine();
-  String pass = "Fail";
+  String result = "Fail";
   if(mark>=60){
-      pass = "Passed";
+result = "Passed";
     }
 System.out.println("Name : "+name);
 System.out.println("Age : "+age);
 System.out.println("Mark : "+mark);
 System.out.println("Grade : "+grade);
-System.out.println(pass);
+System.out.println(result);
 }
 }
