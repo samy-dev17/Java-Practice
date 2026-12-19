@@ -9,7 +9,7 @@ public class Positive_or_negative_or_zero{
     System.out.println("Zero");
       }
       else{
-        System.out.println("Postive");
+        System.out.println("Positive");
       }  
       }
 }
