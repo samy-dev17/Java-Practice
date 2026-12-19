@@ -6,7 +6,7 @@ public class Grade{
     if(a<0){
       System.out.print("Invalid input");
     }
-    else if(a>=90){
+    else if(a>=90 && a<100){
       System.out.println("A");
     }else if (a>=70 && a<90){
     System.out.println("B");
